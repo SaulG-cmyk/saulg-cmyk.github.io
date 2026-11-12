@@ -1,0 +1,30 @@
+Capturas de los prototipos de Unity
+===================================
+
+Unity Play no tiene miniatura personalizada para estos dos juegos y sus
+páginas solo exponen la imagen por defecto, así que el collage usa una
+portada tipográfica por celda. Si quieres capturas reales, guárdalas aquí:
+
+  01.png  → Counting (Unity Play)
+            https://play.unity.com/en/games/4ef6e4f4-fa16-4eb2-b8e3-ed8d0f3e9997/counting
+
+  02.png  → Builds (Unity Play)
+            https://play.unity.com/en/games/79ee73bc-7826-4a85-b3e2-aacb150771a0/builds
+
+  03.png  → Programming Theory (repo)
+            https://github.com/LitGG/Programming-Theory-Repo
+
+  04.png  → Data Persistence (repo)
+            https://github.com/LitGG/Project-Data-Persistence
+
+También se aceptan .jpg (01.jpg, 02.jpg…): main.js intenta primero PNG y,
+si no existe, cambia automáticamente a JPG.
+
+Mientras no haya imagen, cada celda muestra su degradado, su etiqueta
+(PLAY / REPO) y el nombre del proyecto. Se ve intencional, no roto.
+
+Cómo capturar (rápido):
+- Abre el juego en Unity Play, espera a que cargue y usa Win + Shift + S.
+- Recorta solo el canvas del juego, sin barra del navegador.
+- Relación 4:3 o 16:10, ancho mínimo 700 px.
+- Para los repos, sirve una captura de la escena en el editor o del README.
