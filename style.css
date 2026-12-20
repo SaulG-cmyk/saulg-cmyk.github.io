@@ -503,3 +503,50 @@ section[id], footer[id]{scroll-margin-top:84px}
   .statement .w > span{transform:none}
   .hero{min-height:auto}
 }
+
+
+/* ---------- híbrido: formación + accesibilidad ---------- */
+.section-title{margin:0;font-weight:400}
+.work-heading{margin:0;font:inherit}
+.text-link{color:var(--paper);border-bottom:1px solid var(--accent);transition:color .25s}
+.text-link:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.formation{padding:clamp(50px,9vh,110px) 0 clamp(60px,10vh,120px)}
+.formation-statement{
+  font-size:clamp(1.5rem,4.1vw,3.1rem);line-height:1.16;letter-spacing:-.025em;
+  font-weight:500;max-width:24ch;margin:0 0 clamp(36px,6vw,72px)
+}
+.formation-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.formation-card{
+  min-height:260px;display:flex;flex-direction:column;align-items:flex-start;
+  padding:clamp(20px,2.6vw,32px);border:1px solid var(--line-soft);border-radius:22px;
+  background:linear-gradient(145deg,rgba(242,242,237,.075),rgba(242,242,237,.025));
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 18px 50px rgba(0,0,0,.22)
+}
+.formation-card--featured{grid-column:span 2;border-color:rgba(215,255,62,.38);background:linear-gradient(135deg,rgba(215,255,62,.13),rgba(242,242,237,.035) 58%)}
+.formation-card h3{font-size:clamp(1.35rem,2.4vw,2.15rem);line-height:1.08;letter-spacing:-.025em;margin:18px 0 14px}
+.formation-card p:not(.label){color:#B4B4AC;font-size:.92rem;line-height:1.65;margin:0;max-width:48ch}
+.formation-meta{margin-top:auto;padding-top:28px;color:var(--accent)}
+@media (max-width:900px){
+  .formation-grid{grid-template-columns:1fr 1fr}
+  .formation-card--featured{grid-column:span 2}
+}
+@media (max-width:620px){
+  .formation-grid{grid-template-columns:1fr}
+  .formation-card,.formation-card--featured{grid-column:auto;min-height:0}
+  .formation-meta{padding-top:22px}
+}
+
+
+/* Preview editorial para Lugo Castro Herramientas */
+.preview-art--luar{
+  display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;
+  padding:28px;background:linear-gradient(145deg,#f4efe4,#e8dfcf);color:#17130d
+}
+.luar-mark{
+  width:54px;height:54px;display:grid;place-items:center;border:2px solid #c51f24;border-radius:50%;
+  color:#c51f24;font-family:var(--display);font-size:1.25rem;font-weight:900;letter-spacing:-.04em
+}
+.luar-name{font-size:clamp(2rem,4vw,3.4rem);font-weight:700;line-height:.92;letter-spacing:-.045em}
+.luar-tag{color:#c51f24}
